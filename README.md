@@ -15,7 +15,7 @@
 ```json
 {
   "name": "דנה",
-  "profession": "מפתחת Full Stack"
+  "profession": "מפתחת אתרים"
 }
 ```
 
