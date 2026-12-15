@@ -1,0 +1,21 @@
+name: בדיקת כרטיסים
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: בדיקת כרטיסים
+    runs-on: ubuntu-latest
+    steps:
+      - name: מורידים את הקוד
+        uses: actions/checkout@v6
+      - name: בודקים את הכרטיסים
+        run: node scripts/check-cards.mjs
